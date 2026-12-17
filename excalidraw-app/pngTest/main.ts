@@ -180,9 +180,6 @@ const verify = async (
   options: Options = {},
 ) => {
   const { width, height } = await readSize(blob);
-  if (!window.DecompressionStream) {
-    return { ok: true, checks: "not checked, no DecompressionStream" };
-  }
   const crops = getCrops(width, height);
   const { complete, rows, images } = await readTiledPng(blob, crops);
   if (new URLSearchParams(location.search).has("defect")) {
@@ -343,7 +340,9 @@ const getSummary = () => {
     lines.push(
       medium.worker === "yes"
         ? ["good", "Compression ran in a worker"]
-        : ["warn", "Compression didn't run in a worker"],
+        : results.environment.compressionStream
+        ? ["warn", "Compression didn't run in a worker"]
+        : ["good", "Compression ran on the page, as expected in this browser"],
     );
   }
   if (single && medium?.ms) {

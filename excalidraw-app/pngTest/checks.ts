@@ -1,3 +1,5 @@
+import { inflateInPieces } from "@excalidraw/excalidraw/scene/pngTestInflate";
+
 import { CROP } from "./scene";
 
 import type { Crop } from "./scene";
@@ -36,18 +38,10 @@ export const readTiledPng = async (blob: Blob, crops: Crop[]) => {
 
   const stride = 1 + width * channels;
   const images = crops.map(() => new ImageData(CROP.width, CROP.height));
-  const reader = new Blob(idat)
-    .stream()
-    .pipeThrough(new DecompressionStream("deflate"))
-    .getReader();
   let position = 0;
   let filtersOk = true;
   const row = new Uint8Array(stride);
-  for (;;) {
-    const { done, value } = await reader.read();
-    if (done) {
-      break;
-    }
+  const onData = (value: Uint8Array) => {
     for (let read = 0; read < value.length; ) {
       const column = position % stride;
       const size = Math.min(stride - column, value.length - read);
@@ -77,6 +71,22 @@ export const readTiledPng = async (blob: Blob, crops: Crop[]) => {
           }
         });
       }
+    }
+  };
+  const data = new Blob(idat);
+  if (typeof DecompressionStream === "undefined") {
+    await inflateInPieces(data, onData);
+  } else {
+    const reader = data
+      .stream()
+      .pipeThrough(new DecompressionStream("deflate"))
+      .getReader();
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) {
+        break;
+      }
+      onData(value);
     }
   }
   return {
