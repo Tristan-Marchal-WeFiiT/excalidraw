@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>PNG export test</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      window.EXCALIDRAW_ASSET_PATH = window.origin;
+    </script>
+  </head>
+  <body>
+    <main>
+      <h1>PNG export test</h1>
+      <p>
+        Checks how Excalidraw's tiled PNG export behaves in this browser. Keep
+        this tab open and visible while it runs. Nothing is uploaded.
+      </p>
+      <div class="actions">
+        <button id="run" class="primary">Run</button>
+        <button id="copy" disabled>Copy results to clipboard</button>
+      </div>
+      <label class="option">
+        <input id="extra" type="checkbox" />
+        Also try 30,000 × 25,000 px (slower)
+      </label>
+      <div id="status" role="status"></div>
+      <progress id="progress" max="1" value="0" hidden></progress>
+      <div id="verdict"></div>
+      <div class="scroll"><table id="results"></table></div>
+      <div id="crops"></div>
+      <details>
+        <summary>Raw results</summary>
+        <textarea id="raw" readonly rows="12"></textarea>
+      </details>
+    </main>
+    <script type="module" src="./pngTest/main.ts"></script>
+  </body>
+</html>

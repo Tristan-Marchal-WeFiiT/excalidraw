@@ -169,6 +169,11 @@ export default defineConfig(({ mode }) => {
     build: {
       outDir: "build",
       rollupOptions: {
+        // the PNG export test page is only for this branch
+        input: {
+          index: path.resolve(__dirname, "index.html"),
+          "png-test": path.resolve(__dirname, "png-test.html"),
+        },
         output: {
           assetFileNames(chunkInfo) {
             if (chunkInfo?.name?.endsWith(".woff2")) {
