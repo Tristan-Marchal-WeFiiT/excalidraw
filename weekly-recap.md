@@ -4,30 +4,33 @@ Période couverte : du 2026-12-10 au 2026-12-17 (7 jours)
 
 ## Impact fort
 
-- **Figma** · [FigJam, Specs, and Slides, now in ChatGPT](https://www.figma.com/release-notes/) (2026-12-15) : le plugin Figma pour ChatGPT prend désormais en charge FigJam, Specs et Slides pour le brainstorming et la planification.
-  Pourquoi : on peut maintenant générer un whiteboard FigJam depuis un assistant IA, ce qui concurrence directement le text-to-diagram et le whiteboard d'Excalidraw.
+- **Figma** · [FigJam, Specs, and Slides, now in ChatGPT](https://www.figma.com/release-notes/) (2026-12-15) : depuis ChatGPT, on peut brainstormer dans FigJam, rédiger des specs et présenter dans Slides, avec l'équipe en direct.
+  Pourquoi : un whiteboard collaboratif qu'on pilote depuis un assistant IA, c'est en concurrence directe avec l'usage IA + whiteboard d'Excalidraw.
 
 ## Impact moyen
 
-- **Figma** · [Figma's agent is now in Slack](https://www.figma.com/release-notes/) (2026-12-16) : en mentionnant l'agent Figma dans un fil Slack, on lui fait traiter un retour directement dans le fichier de design lié.
-  Pourquoi : une intégration qui porte la collaboration hors de l'outil, un usage que les équipes d'Excalidraw peuvent attendre aussi.
-- **Figma** · [Discover connectors in the Community](https://www.figma.com/release-notes/) (2026-12-14) : on peut parcourir et rechercher dans la Community des connecteurs qui donnent à l'agent le contexte d'autres outils.
-  Pourquoi : un écosystème d'intégrations autour de l'agent IA, adjacent aux intégrations et à l'IA d'Excalidraw.
+- **Figma** · [Figma's agent is now in Slack](https://www.figma.com/release-notes/) (2026-12-16) : mentionner @Figma dans Slack pour appliquer des retours, créer un prototype ou résumer une discussion dans un board FigJam.
+  Pourquoi : intégration Slack qui fait apparaître des boards FigJam directement dans les discussions d'équipe.
+- **Figma** · [December updates to the Figma agent](https://www.figma.com/blog/9-figma-agent-updates/) (2026-12-15) : huit nouveautés pour l'agent (choix du modèle et de l'effort, skills, mémoire, mention de l'agent dans les commentaires…).
+  Pourquoi : l'agent IA de Figma progresse vite, ce qui place la barre plus haut pour les fonctionnalités IA d'Excalidraw.
+- **Figma** · [Discover connectors in the Community](https://www.figma.com/community/connectors) (2026-12-14) : un catalogue de connecteurs, avec recherche, qui donnent à l'agent le contexte d'autres outils.
+  Pourquoi : un écosystème d'intégrations qu'un utilisateur d'Excalidraw pourrait comparer à ce que propose Excalidraw.
 
 ## Impact faible
 
-- **Figma** · [More ways to manage guidelines](https://www.figma.com/release-notes/) (2026-12-16) : les guidelines du design system se consultent et se modifient dans Figma, avec l'agent ou en masse via MCP.
-  Pourquoi : propre aux design systems, sans équivalent dans Excalidraw.
-- **Figma** · [December updates to the Figma agent](https://www.figma.com/release-notes/) (2026-12-15) : huit nouvelles fonctions pour l'agent, dont les effets de verre, le choix du modèle, la mémoire et les vidéos en pièce jointe.
-  Pourquoi : un agent orienté design d'interfaces, loin du dessin de diagrammes.
-- **Figma** · [Allow Figma's Outbound IP Addresses](https://www.figma.com/release-notes/) (2026-12-14) : les admins peuvent ajouter les IP sortantes de Figma aux listes autorisées de leurs services connectés.
-  Pourquoi : de l'administration réseau pour les entreprises.
-- **Figma** · [Prototype with more creative control](https://www.figma.com/release-notes/) (2026-12-10) : des prototypes construits par l'agent, l'édition via MCP, des variables d'easing et de timing et la lecture en boucle.
-  Pourquoi : du prototypage d'interfaces, hors du périmètre d'Excalidraw.
+- **Figma** · [More ways to manage guidelines](https://help.figma.com/hc/en-us/articles/43509372175511-Add-guidelines-files-to-a-design-library) (2026-12-16) : les règles d'usage du design system se gèrent dans Figma, avec l'agent ou via MCP.
+  Pourquoi : concerne les design systems, sans lien direct avec Excalidraw.
+- **Figma** · [Allow Figma's Outbound IP Addresses](https://help.figma.com/hc/en-us/articles/45639871510295-Allow-Figma-s-outbound-IP-addresses) (2026-12-14) : plages d'IP sortantes de Figma à ajouter aux listes autorisées des admins.
+  Pourquoi : réglage d'admin entreprise.
+- **Figma** · [Prototype with more creative control](https://help.figma.com/hc/en-us/articles/24004778051479-Make-interactions-with-AI) (2026-12-10) : prototypes construits par l'agent, modifiables via MCP, et nouvelles variables d'animation.
+  Pourquoi : concerne le prototypage d'interfaces, en dehors du périmètre d'Excalidraw.
 
 ## Rien livré
 
-- tldraw : aucune release datée sur la période (tldraw.dev/releases n'affiche pas de dates ; la dernière version, v5.7, n'a pas pu être datée).
-- Miro : aucune release sur la période (dernière annonce le 2026-12-08, « Laser pointer »).
-- Whimsical : aucune release datée sur la période (whimsical.com/releases n'affiche pas de dates ; la dernière version, 2026.15 « Agent attribution », n'a pas pu être datée).
-- Lucidchart : aucune release sur la période.
+- tldraw : aucune release datée sur la période. La page n'affiche pas de date de release ; la plus récente est v5.7.
+- Whimsical : aucune release datée sur la période. La page n'affiche pas de date de release ; la plus récente est 2026.15.
+- Lucidchart : aucune release sur la période. Les derniers posts datent du 2026-12-08.
+
+## Sources en échec
+
+- miro-releases-fetcher : page de release notes inaccessible (HTTP 403).
