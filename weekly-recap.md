@@ -1,33 +1,40 @@
-# Veille concurrentielle : récap du 2026-12-17
+# Veille concurrentielle : récap du 2026-12-19
 
-Période couverte : du 2026-12-10 au 2026-12-17 (7 jours)
+Période couverte : du 2026-12-12 au 2026-12-19 (7 jours)
 
 ## Impact fort
 
-- **Figma** · [FigJam, Specs, and Slides, now in ChatGPT](https://www.figma.com/release-notes/) (2026-12-15) : le plugin Figma pour ChatGPT prend désormais en charge FigJam, Specs et Slides pour le brainstorming et la planification.
-  Pourquoi : on peut maintenant générer un whiteboard FigJam depuis un assistant IA, ce qui concurrence directement le text-to-diagram et le whiteboard d'Excalidraw.
+- **Figma** · [FigJam, Specs, and Slides, now in ChatGPT](https://chatgpt.com/plugins/figma?open_in_app) (2026-12-15) : on peut faire un brainstorming dans FigJam, travailler dans Specs et partager dans Slides sans quitter ChatGPT, en collaboration temps réel.
+  Pourquoi : un whiteboard collaboratif directement dans un assistant IA, c'est le terrain du dessin et des diagrammes générés par IA d'Excalidraw.
 
 ## Impact moyen
 
-- **Figma** · [Figma's agent is now in Slack](https://www.figma.com/release-notes/) (2026-12-16) : en mentionnant l'agent Figma dans un fil Slack, on lui fait traiter un retour directement dans le fichier de design lié.
-  Pourquoi : une intégration qui porte la collaboration hors de l'outil, un usage que les équipes d'Excalidraw peuvent attendre aussi.
-- **Figma** · [Discover connectors in the Community](https://www.figma.com/release-notes/) (2026-12-14) : on peut parcourir et rechercher dans la Community des connecteurs qui donnent à l'agent le contexte d'autres outils.
-  Pourquoi : un écosystème d'intégrations autour de l'agent IA, adjacent aux intégrations et à l'IA d'Excalidraw.
+- **Figma** · [Figma Specs updates](https://help.figma.com/hc/en-us/articles/44049066011671-Guide-to-Specs-in-Figma) (2026-12-17) : Specs ajoute soulignement et surlignage, @mentions, vidéos intégrées, calques de code, liens vers des fichiers Figma, recherche Cmd+F et export PDF.
+  Pourquoi : outil de documentation adjacent ; l'export PDF et l'embed renforcent l'écosystème Figma autour des tableaux.
+- **Figma** · [Figma's agent is now in Slack](https://help.figma.com/hc/en-us/articles/41842203241623) (2026-12-16) : en mentionnant @Figma dans Slack, l'agent applique des retours, crée un prototype ou résume la discussion dans un tableau FigJam.
+  Pourquoi : intégration qui génère des tableaux FigJam par IA depuis Slack, un usage qu'Excalidraw ne couvre pas.
+- **Figma** · [December updates to the Figma agent](https://www.figma.com/blog/9-figma-agent-updates/) (2026-12-15) : huit nouveautés pour l'agent (effets de verre, choix du modèle et de l'effort, file de prompts, mémoire, vidéos jointes, mention dans les commentaires).
+  Pourquoi : l'agent IA de Figma mûrit vite ; à suivre face aux fonctions IA d'Excalidraw, même s'il cible surtout le design d'interfaces.
+- **Figma** · [Discover connectors in the Community](https://www.figma.com/community/connectors) (2026-12-14) : catalogue de connecteurs dans la Communauté Figma pour donner à l'agent le contexte d'autres outils.
+  Pourquoi : écosystème d'intégrations qui renforce l'attrait de FigJam face à Excalidraw.
 
 ## Impact faible
 
-- **Figma** · [More ways to manage guidelines](https://www.figma.com/release-notes/) (2026-12-16) : les guidelines du design system se consultent et se modifient dans Figma, avec l'agent ou en masse via MCP.
-  Pourquoi : propre aux design systems, sans équivalent dans Excalidraw.
-- **Figma** · [December updates to the Figma agent](https://www.figma.com/release-notes/) (2026-12-15) : huit nouvelles fonctions pour l'agent, dont les effets de verre, le choix du modèle, la mémoire et les vidéos en pièce jointe.
-  Pourquoi : un agent orienté design d'interfaces, loin du dessin de diagrammes.
-- **Figma** · [Allow Figma's Outbound IP Addresses](https://www.figma.com/release-notes/) (2026-12-14) : les admins peuvent ajouter les IP sortantes de Figma aux listes autorisées de leurs services connectés.
-  Pourquoi : de l'administration réseau pour les entreprises.
-- **Figma** · [Prototype with more creative control](https://www.figma.com/release-notes/) (2026-12-10) : des prototypes construits par l'agent, l'édition via MCP, des variables d'easing et de timing et la lecture en boucle.
-  Pourquoi : du prototypage d'interfaces, hors du périmètre d'Excalidraw.
+- **Figma** · [Managed authorization for Figma in ChatGPT](https://help.figma.com/hc/en-us/articles/41992841175959-Set-up-enterprise-managed-authorization-for-Figma-MCP) (2026-12-17) : les admins Enterprise/Organization en SSO SAML configurent le plugin Figma une seule fois pour toute l'équipe dans ChatGPT, Codex et dots.
+  Pourquoi : administration entreprise, sans effet direct sur Excalidraw.
+- **Figma** · [More ways to manage guidelines](https://help.figma.com/hc/en-us/articles/43509372175511-Add-guidelines-files-to-a-design-library) (2026-12-16) : les guidelines du design system se gèrent dans Figma, par l'agent ou en masse via MCP, et sont publiées avec la bibliothèque.
+  Pourquoi : design system pur, hors du périmètre d'Excalidraw.
+- **Figma** · [Allow Figma's Outbound IP Addresses](https://help.figma.com/hc/en-us/articles/45639871510295-Allow-Figma-s-outbound-IP-addresses) (2026-12-14) : publication des plages IP sortantes de Figma pour les services qui filtrent par IP.
+  Pourquoi : réseau et administration, sans rapport direct.
 
 ## Rien livré
 
-- tldraw : aucune release datée sur la période (tldraw.dev/releases n'affiche pas de dates ; la dernière version, v5.7, n'a pas pu être datée).
-- Miro : aucune release sur la période (dernière annonce le 2026-12-08, « Laser pointer »).
-- Whimsical : aucune release datée sur la période (whimsical.com/releases n'affiche pas de dates ; la dernière version, 2026.15 « Agent attribution », n'a pas pu être datée).
+- tldraw : aucune release datée sur la période (la page des releases n'affiche pas de dates ; dernière version listée v5.7).
+- Whimsical : aucune release datée sur la période (la page des releases n'affiche pas de dates ; dernière version listée 2026.15 « Agent attribution »).
 - Lucidchart : aucune release sur la période.
+
+## Sources en échec
+
+- miro-releases-fetcher : page des Product Announcements inaccessible (HTTP 403).
+
+Note : pour Figma, les entrées du 12 et du 13 décembre n'ont peut-être pas pu être lues (pagination « Load more » inaccessible).
